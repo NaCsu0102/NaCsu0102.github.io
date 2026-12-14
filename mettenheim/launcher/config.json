@@ -6,7 +6,7 @@
   "discord": "https://discord.gg/YgPugJAWYe",
   "discordAppId": "1578094297209901076",
   "updateUrl": "https://nacsu0102.github.io/mettenheim/launcher/config.json",
-  "totalSizeGb": 50,
+  "totalSizeGb": 50.5,
   "mods": [
     { "id": "3849731425", "name": "Chronicles: Mettenheim Map" },
     { "id": "3722388367", "name": "ModControlPanel" },
