@@ -6,7 +6,7 @@
   "discord": "https://discord.gg/YgPugJAWYe",
   "discordAppId": "1578094297209901076",
   "updateUrl": "https://nacsu0102.github.io/mettenheim/launcher/config.json",
-  "totalSizeGb": 56.7,
+  "totalSizeGb": 57.5,
   "mods": [
     { "id": "3849731425", "name": "Chronicles: Mettenheim Map" },
     { "id": "3722388367", "name": "ModControlPanel" },
@@ -42,6 +42,7 @@
     { "id": "3721485540", "name": "Exiled Aesthetics" },
     { "id": "3852812815", "name": "ChronicleS Juli Armor [CJA]" },
     { "id": "3860616336", "name": "Chronicles Clothing and Weapons" },
+    { "id": "3863578888", "name": "ChronicleS Juli Building and Decor [CJB]" },
     { "id": "3721991191", "name": "Shani's Spoils" },
     { "id": "3723984284", "name": "TDI_Building" },
     { "id": "3719533578", "name": "Caelum Decorations" },
